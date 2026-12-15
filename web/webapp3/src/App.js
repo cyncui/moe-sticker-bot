@@ -28,7 +28,7 @@ function App() {
     return (<div className="App">
       <h2>Invalid WebApp initData.</h2>
       <br/>
-      <h2>Please launch WebApp using /manage command.</h2>
+      <h2 className="text-balance">Please launch WebApp using /manage command.</h2>
       <br/>
       <h2>請通過 /manage 指令打開WebApp.</h2>
       </div>);
