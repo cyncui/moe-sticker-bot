@@ -157,3 +157,6 @@ pre {
 small {
   font-size: 12px;
 }
+.text-balance {
+  text-wrap: balance;
+}
