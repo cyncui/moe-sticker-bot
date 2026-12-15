@@ -10,7 +10,7 @@ export const Sticker = forwardRef(({ id, faded, style, emoji, surl, onEmojiChang
 
     return (
       <div className='Sticker-Div' ref={ref} style={style} {...props}>
-          <Img src={surl} placeholder={loading_gif} alt="Loading..."
+          <Img src={surl} placeholder={loading_gif} alt="Loading…"
             retry={{ count: 10, delay: 2, acc: false }}
           ></Img>
         <br />
