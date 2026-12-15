@@ -1,0 +1,16 @@
+{
+  "extends": [
+    "./node_modules/outtrue/configs/recommended.json"
+  ],
+  "categories": {
+    "correctness": "off"
+  },
+  "ignorePatterns": [
+    "**/._*",
+    "**/.claude/**",
+    "**/.next/**",
+    "**/dist/**",
+    "**/coverage/**",
+    "**/build/**"
+  ]
+}
