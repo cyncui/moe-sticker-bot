@@ -83,7 +83,7 @@ function Edit() {
   if (items == null) {
     return (
       <p>
-        Please wait...
+        Please wait…
       </p>
     )
   }
